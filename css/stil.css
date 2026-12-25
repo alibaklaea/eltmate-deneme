@@ -307,3 +307,19 @@ body.tahta .oyun-alan { font-size: 1.5rem; }
 .kar-res { height: 1.5em; width: auto; max-width: 100%; vertical-align: bottom; filter: drop-shadow(0 6px 8px rgba(16,60,80,.18)); }
 .kar-buyuk .kar-res { height: 1.6em; }
 @media print { .ark-res { box-shadow: none; background: none; } }
+
+/* KVKK izin penceresi (js/izinler.js) */
+.izin-perde { position: fixed; inset: 0; z-index: 1000; display: grid; place-items: center; padding: 16px; background: rgba(12, 22, 40, .55); }
+.izin-kutu { width: min(620px, 100%); max-height: calc(100vh - 32px); overflow-y: auto; background: #fff; color: #14284b; border-radius: 18px; box-shadow: 0 24px 60px rgba(0, 0, 0, .3); padding: 22px 24px 18px; }
+.izin-ust { display: flex; align-items: center; gap: 10px; } .izin-ust h2 { margin: 0; font-size: 1.25rem; } .izin-ikon { font-size: 1.5rem; }
+.izin-ic { font-size: .98rem; line-height: 1.55; } .izin-ic ul { padding-left: 1.2em; } .izin-ic li { margin: 4px 0; }
+.izin-onay { display: flex; gap: 10px; align-items: flex-start; margin: 10px 0; padding: 10px 12px; border-radius: 12px; background: #fff7d6; font-weight: 600; }
+.izin-onay input { width: 22px; height: 22px; flex: none; margin-top: 1px; }
+.izin-dugme { display: flex; justify-content: flex-end; gap: 10px; margin-top: 14px; flex-wrap: wrap; } .izin-dugme .btn { min-height: 44px; }
+.izin-liste { list-style: none; padding: 0; margin: 10px 0 0; display: grid; gap: 8px; }
+.izin-liste li { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; padding: 10px 12px; border: 1px solid #e3e8ef; border-radius: 12px; }
+.izin-liste li > span { flex: 1 1 220px; min-width: 0; } .izin-liste b { display: block; } .izin-liste small { color: #5b6b7a; }
+.izin-kunye { text-align: center; margin: 20px 0; }
+.izin-kutu .izin-panel { box-shadow: none; border: 0; padding: 0; margin: 0; }
+@media print { .izin-perde, .izin-kunye { display: none !important; } }
+.izin-dugme .btn[disabled] { opacity: .45; cursor: not-allowed; }

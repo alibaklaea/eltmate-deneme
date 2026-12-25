@@ -12,30 +12,30 @@
 <link rel="stylesheet" href="css/stil.css">
 <link rel="stylesheet" href="css/dinleme.css">
 <link rel="stylesheet" href="css/ders.css">
-<link rel="stylesheet" href="css/kabuk.css">
+<link rel="stylesheet" href="css/tema.css">
 <link rel="stylesheet" href="css/demo.css">
 <link rel="icon" href="img/eltmate-ikon.png">
 </head>
 <body>
-<aside class="yan" id="yan" aria-label="Ana menü">
-  <a class="marka" href="#haftalar"><img src="img/eltmate-ikon.png" alt=""><span><b>ELT<i>mate</i></b><small>English teaching assistant</small></span></a>
-  <nav class="menu" id="menu" aria-label="Bölümler"></nav>
-  <div class="yan-alt"><a class="yan-ogr" href="ogrenci.html" target="_blank" rel="noopener"><span>Aa</span><span><b>English Club</b><small>Öğrenci uygulamasını aç</small></span></a></div>
-</aside>
-<div class="yan-perde" id="yan-perde"></div>
-<header class="ust">
-  <button class="ikon menu-ac" id="menu-ac" aria-label="Menü" aria-expanded="false"><svg class="ik" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
-  <a class="ust-marka" href="#haftalar" aria-label="ELTmate ana sayfa"><img src="img/eltmate-ikon.png" alt=""><span>ELT<i>mate</i></span></a>
+<header class="ust" id="ust">
+  <div class="ust-satir">
+  <button class="ikon menu-ac" id="menu-ac" aria-label="Menü" aria-expanded="false" aria-controls="menu"><svg class="ik" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <a class="marka" href="#haftalar" aria-label="ELTmate ana sayfa"><img src="img/eltmate-ikon.png" alt=""><span><b>ELT<i>mate</i></b><small>English teaching assistant</small></span></a>
+  <nav class="gruplar" id="gruplar" aria-label="Ana bölümler"></nav>
   <div class="ara" role="search"><svg class="ik" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
-    <input id="ara" type="search" placeholder="Ünite, kelime, etkinlik veya sayfa ara…" aria-label="Ara" autocomplete="off" aria-controls="ara-sonuc" aria-expanded="false">
+    <input id="ara" type="search" placeholder="Ara: ünite, kelime, sayfa…" aria-label="Ara" autocomplete="off" aria-controls="ara-sonuc" aria-expanded="false">
     <div class="ara-sonuc" id="ara-sonuc" role="listbox" hidden></div></div>
   <nav class="sinif-sec" id="sinif-sec" aria-label="Sınıf düzeyi"></nav>
   <div class="ust-sag">
     <button class="ikon" id="tahta-modu" title="Akıllı tahta modu (iri yazı)" aria-label="Akıllı tahta modu"><svg class="ik" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M12 16v4M8 20h8"/></svg></button>
     <button class="ikon" id="tam-ekran" title="Tam ekran" aria-label="Tam ekran"><svg class="ik" viewBox="0 0 24 24"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg></button>
+    <a class="ikon ec" href="ogrenci.html" target="_blank" rel="noopener" title="English Club (öğrenci uygulaması)" aria-label="English Club öğrenci uygulaması"><b>Aa</b></a>
     <a class="ikon" href="#ayarlar" title="Ayarlar" aria-label="Ayarlar"><svg class="ik" viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="4"/><path d="M4.5 21c.8-4 3.8-6 7.5-6s6.7 2 7.5 6"/></svg></a>
   </div>
+  </div>
+  <nav class="menu" id="menu" aria-label="Bölümler"></nav>
 </header>
+<div class="yan-perde" id="yan-perde"></div>
 <div class="hafta-bar" id="hafta-bar" hidden></div>
 <main id="sayfa" class="sayfa"></main>
 <div id="baski"></div>
